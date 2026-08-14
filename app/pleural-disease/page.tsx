@@ -43,7 +43,6 @@ export default function PleuralDiseasePage() {
    <PageHero
     title="Pleural disease and asbestos"
     subtitle="Non-malignant conditions of the lung lining caused by asbestos exposure, plaques, thickening, effusion, and diffuse fibrosis."
-    backgroundImage="/images/pleural-disease-hero.png"
     className="bg-gradient-to-br from-slate-800 to-blue-800"
    />
 

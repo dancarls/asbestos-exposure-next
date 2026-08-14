@@ -36,7 +36,6 @@ export default function BaieVertePage() {
     icon={<MapPin className="h-8 w-8" />}
     iconText="Occupational history, Newfoundland"
     className="bg-gradient-to-br from-slate-800 to-blue-800"
-    backgroundImage="/images/asbestos-construction-site.png"
    />
 
    <section className="py-10">

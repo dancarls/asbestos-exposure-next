@@ -155,7 +155,6 @@ export default function LaryngealCancerPage() {
    <PageHero
     title="Laryngeal Cancer & Asbestos Exposure"
     subtitle="Understanding the connection between asbestos exposure and voice box cancer"
-    backgroundImage="/images/laryngeal-cancer-hero.jpg"
     icon={<Throat className="h-8 w-8" />}
     iconText="40% increased risk from asbestos exposure"
     className="bg-gradient-to-br from-green-900 to-green-700"
@@ -271,7 +270,7 @@ export default function LaryngealCancerPage() {
        transition={{ duration: 0.6 }}
       >
        <Image
-        src="/images/larynx-anatomy.jpg"
+        src="/images/laryngeal-cancer-hero.png"
         alt="Larynx anatomy showing voice box structure"
         width={500}
         height={300}
@@ -516,7 +515,7 @@ export default function LaryngealCancerPage() {
       </div>
       <div>
        <Image
-        src="/images/asbestos-larynx-damage.jpg"
+        src="/images/asbestos-exposure-information.png"
         alt="How asbestos fibers damage the larynx"
         width={500}
         height={400}
@@ -809,7 +808,7 @@ export default function LaryngealCancerPage() {
          transition={{ duration: 0.6 }}
         >
          <Image
-          src="/images/laryngeal-cancer-symptoms.jpg"
+          src="/images/laryngeal-cancer-hero.png"
           alt="Laryngeal cancer symptoms illustration"
           width={500}
           height={600}

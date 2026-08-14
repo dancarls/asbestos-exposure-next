@@ -35,7 +35,6 @@ export default function RemovalCostPage() {
     icon={<DollarSign className="h-8 w-8" />}
     iconText="Homeowner cost guide"
     className="bg-gradient-to-br from-slate-800 to-blue-800"
-    backgroundImage="/images/asbestos-construction-site.png"
    />
 
    <section className="py-10">

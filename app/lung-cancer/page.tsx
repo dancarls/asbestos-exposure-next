@@ -147,7 +147,7 @@ export default function LungCancerPage() {
    <PageHero
     title="Lung Cancer & Asbestos Exposure"
     subtitle="Understanding the deadly connection between asbestos exposure and lung cancer"
-    backgroundImage="/images/lung-cancer-hero.jpg"
+    backgroundImage="/images/lung-cancer-hero.png"
     icon={<Lungs className="h-8 w-8" />}
     iconText="50-90x higher risk with asbestos + smoking"
     className="bg-gradient-to-br from-red-900 to-red-700"
@@ -267,7 +267,7 @@ export default function LungCancerPage() {
        transition={{ duration: 0.6 }}
       >
        <Image
-        src="/images/lung-anatomy.jpg"
+        src="/images/lung-cancer-hero.png"
         alt="Lung anatomy showing respiratory system"
         width={500}
         height={300}
@@ -529,7 +529,7 @@ export default function LungCancerPage() {
       </div>
       <div>
        <Image
-        src="/images/asbestos-lung-damage.jpg"
+        src="/images/asbestos-exposure-information.png"
         alt="How asbestos fibers damage lung tissue"
         width={500}
         height={400}
@@ -853,7 +853,7 @@ export default function LungCancerPage() {
          transition={{ duration: 0.6 }}
         >
          <Image
-          src="/images/lung-cancer-symptoms.jpg"
+          src="/images/lung-cancer-hero.png"
           alt="Lung cancer symptoms illustration"
           width={500}
           height={600}

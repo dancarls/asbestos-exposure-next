@@ -36,7 +36,6 @@ export default function WorkSafeBCPage() {
     icon={<FileText className="h-8 w-8" />}
     iconText="British Columbia, provincial claim mechanics"
     className="bg-gradient-to-br from-slate-800 to-blue-800"
-    backgroundImage="/images/asbestos-construction-site.png"
    />
 
    <section className="py-10">

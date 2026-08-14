@@ -84,7 +84,6 @@ export default function AsbestosBanCanadaPage() {
     icon={<Calendar className="h-8 w-8" />}
     iconText="Timeline &amp; regulatory guide"
     className="bg-gradient-to-br from-slate-800 to-blue-800"
-    backgroundImage="/images/asbestos-construction-site.png"
    />
 
    {/* Answer up top for featured-snippet capture */}

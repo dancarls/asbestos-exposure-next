@@ -46,7 +46,6 @@ export default function CompensationPage() {
    <PageHero
     title="How much is an asbestos claim worth in Canada?"
     subtitle="A sourced overview of the three main compensation paths, provincial workers' compensation, asbestos trust funds, and civil claims, with links to each program's published parameters."
-    backgroundImage="/images/compensation-legal-documents.png"
     icon={<DollarSign className="h-8 w-8" />}
     iconText="Sourced from Canadian government and trust fund publications"
     className="bg-gradient-to-br from-slate-800 to-blue-800"

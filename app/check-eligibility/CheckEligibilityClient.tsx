@@ -139,7 +139,6 @@ export default function CheckEligibilityClient() {
    <PageHero
     title="See if you may qualify for compensation"
     subtitle="A short questionnaire that helps us match you with an independent Canadian lawyer who handles asbestos and mesothelioma claims. Not a legal-eligibility decision."
-    backgroundImage="/placeholder.svg?height=400&width=1200&text=Eligibility+Assessment"
    />
 
    {/* Honest framing bar */}

@@ -70,7 +70,6 @@ export default function AboutAsbestosPage() {
    <PageHero
     title="Understanding Asbestos"
     subtitle="Learn about asbestos, its uses in Canada, and why it poses serious health risks"
-    backgroundImage="/images/asbestos-hero.jpg"
     icon={<AlertTriangle className="h-8 w-8" />}
     iconText="Critical Health Information for Canadians"
     className="bg-gradient-to-br from-gray-900 to-gray-700"
@@ -114,7 +113,7 @@ export default function AboutAsbestosPage() {
        transition={{ duration: 0.6 }}
       >
        <Image
-        src="/images/asbestos-fibers.jpg"
+        src="/images/common-exposure-sources.png"
         alt="Asbestos mineral fibers under microscope"
         width={500}
         height={300}

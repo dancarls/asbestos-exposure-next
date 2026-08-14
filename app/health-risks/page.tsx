@@ -80,7 +80,6 @@ export default function HealthRisksPage() {
    <PageHero
     title="Asbestos Health Risks"
     subtitle="Understanding the serious health conditions caused by asbestos exposure"
-    backgroundImage="/images/health-risks-hero.jpg"
     icon={<AlertCircle className="h-8 w-8" />}
     iconText="Early detection and medical care are crucial"
     className="bg-gradient-to-br from-red-900 to-red-700"
@@ -226,7 +225,7 @@ export default function HealthRisksPage() {
        </div>
        <div>
         <Image
-         src="/images/mesothelioma-medical.jpg"
+         src="/images/mesothelioma-hero.png"
          alt="Mesothelioma medical illustration"
          width={500}
          height={300}
@@ -245,7 +244,7 @@ export default function HealthRisksPage() {
       >
        <div className="order-2 lg:order-1">
         <Image
-         src="/images/lung-cancer-medical.jpg"
+         src="/images/lung-cancer-hero.png"
          alt="Lung cancer medical illustration"
          width={500}
          height={300}
@@ -368,7 +367,7 @@ export default function HealthRisksPage() {
        </div>
        <div>
         <Image
-         src="/images/asbestosis-lung.jpg"
+         src="/images/asbestosis-hero.png"
          alt="Asbestosis lung scarring illustration"
          width={500}
          height={300}
@@ -387,7 +386,7 @@ export default function HealthRisksPage() {
       >
        <div className="order-2 lg:order-1">
         <Image
-         src="/images/pleural-disease-medical.jpg"
+         src="/images/pleural-disease-hero.png"
          alt="Pleural disease medical illustration"
          width={500}
          height={300}
@@ -501,7 +500,7 @@ export default function HealthRisksPage() {
        </div>
        <div>
         <Image
-         src="/images/ovarian-cancer-medical.jpg"
+         src="/images/ovarian-cancer-hero.png"
          alt="Ovarian cancer medical illustration"
          width={500}
          height={300}
@@ -519,7 +518,7 @@ export default function HealthRisksPage() {
       >
        <div className="order-2 lg:order-1">
         <Image
-         src="/images/laryngeal-cancer-medical.jpg"
+         src="/images/laryngeal-cancer-hero.png"
          alt="Laryngeal cancer medical illustration"
          width={500}
          height={300}
@@ -642,7 +641,7 @@ export default function HealthRisksPage() {
        </div>
        <div>
         <Image
-         src="/images/pleural-disease-medical.jpg"
+         src="/images/pleural-disease-hero.png"
          alt="Pleural disease medical illustration"
          width={500}
          height={300}
@@ -783,7 +782,7 @@ export default function HealthRisksPage() {
        transition={{ duration: 0.6 }}
       >
        <Image
-        src="/images/hope-and-medical-research.jpg"
+        src="/images/health-risks-medical-consultation.png"
         alt="Hope and medical research"
         width={600}
         height={400}

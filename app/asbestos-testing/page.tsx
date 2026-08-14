@@ -55,7 +55,6 @@ export default function AsbestosTestingPage() {
    <PageHero
     title="Asbestos testing in Canada, explained"
     subtitle="When to test, what samples labs need, how much it costs, and how to read the result. Written for Canadian homeowners, workers, and families."
-    backgroundImage="/images/asbestos-construction-site.png"
     icon={<FlaskConical className="h-8 w-8" />}
     iconText="Guide by AsbestosExposure.ca"
     className="bg-gradient-to-br from-slate-800 to-blue-800"

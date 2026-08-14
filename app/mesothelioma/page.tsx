@@ -147,7 +147,7 @@ export default function MesotheliomaPage() {
    <PageHero
     title="Mesothelioma: The Asbestos Cancer"
     subtitle="Understanding this rare and aggressive cancer caused almost exclusively by asbestos exposure"
-    backgroundImage="/images/mesothelioma-hero.jpg"
+    backgroundImage="/images/mesothelioma-hero.png"
     icon={<Lungs className="h-8 w-8" />}
     iconText="99% caused by asbestos exposure"
     className="bg-gradient-to-br from-purple-900 to-purple-700"
@@ -268,7 +268,7 @@ export default function MesotheliomaPage() {
        transition={{ duration: 0.6 }}
       >
        <Image
-        src="/images/mesothelium-anatomy.jpg"
+        src="/images/mesothelioma-hero.png"
         alt="Mesothelium anatomy showing protective lining"
         width={500}
         height={300}
@@ -459,7 +459,7 @@ export default function MesotheliomaPage() {
       </div>
       <div>
        <Image
-        src="/images/asbestos-mesothelioma-process.jpg"
+        src="/images/asbestos-exposure-information.png"
         alt="How asbestos fibers cause mesothelioma"
         width={500}
         height={400}
@@ -783,7 +783,7 @@ export default function MesotheliomaPage() {
          transition={{ duration: 0.6 }}
         >
          <Image
-          src="/images/mesothelioma-symptoms.jpg"
+          src="/images/mesothelioma-hero.png"
           alt="Mesothelioma symptoms illustration"
           width={500}
           height={600}

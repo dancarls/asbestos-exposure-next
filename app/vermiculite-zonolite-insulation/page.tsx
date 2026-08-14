@@ -38,7 +38,6 @@ export default function VermiculitePage() {
     icon={<Home className="h-8 w-8" />}
     iconText="Canadian homeowner guide"
     className="bg-gradient-to-br from-slate-800 to-blue-800"
-    backgroundImage="/images/asbestos-construction-site.png"
    />
 
    <section className="py-10">
