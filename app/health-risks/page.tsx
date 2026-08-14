@@ -376,64 +376,6 @@ export default function HealthRisksPage() {
        </div>
       </motion.div>
 
-      {/* Pleural Diseases */}
-      <motion.div
-       className="grid lg:grid-cols-2 gap-12 items-center"
-       initial={{ opacity: 0, y: 30 }}
-       whileInView={{ opacity: 1, y: 0 }}
-       viewport={{ once: true }}
-       transition={{ duration: 0.6 }}
-      >
-       <div className="order-2 lg:order-1">
-        <Image
-         src="/images/pleural-disease-hero.png"
-         alt="Pleural disease medical illustration"
-         width={500}
-         height={300}
-         className="rounded-lg shadow-lg"
-        />
-       </div>
-       <div className="order-1 lg:order-2">
-        <div className="flex items-center mb-4">
-         <Badge className="mr-3 bg-blue-500">Common</Badge>
-         <h3 className="text-2xl font-bold text-gray-900">Pleural Diseases</h3>
-        </div>
-        <p className="text-gray-600 mb-6">
-         Various non-cancerous conditions affecting the pleura (the thin membrane surrounding the lungs)
-         including pleural plaques, pleural effusion, pleural thickening, and pleural fibrosis. These
-         conditions develop when asbestos fibers penetrate the pleural space, causing inflammation and scarring
-         of the delicate membrane tissue. While not immediately life-threatening like cancer, pleural diseases
-         can significantly impact breathing capacity, lung function, and overall quality of life. Pleural
-         plaques are the most common asbestos-related condition, appearing as calcified deposits on the pleural
-         surface. These conditions often serve as early indicators of asbestos exposure and may increase the
-         risk of developing more serious asbestos-related diseases later.
-        </p>
-        <div className="space-y-4">
-         <div className="grid grid-cols-1 gap-4 text-sm">
-          <div>
-           <strong>Types of Pleural Disease:</strong>
-           <ul className="mt-2 space-y-2 text-gray-600">
-            <li>
-             • <strong>Pleural Plaques:</strong> Calcified deposits on lung lining, usually benign but
-             indicate exposure
-            </li>
-            <li>
-             • <strong>Pleural Effusion:</strong> Fluid buildup around lungs causing breathing difficulties
-            </li>
-            <li>
-             • <strong>Pleural Thickening:</strong> Scarring and thickening of lung lining reducing lung
-             capacity
-            </li>
-            <li>
-             • <strong>Pleural Fibrosis:</strong> Extensive scarring causing severe breathing impairment
-            </li>
-           </ul>
-          </div>
-         </div>
-        </div>
-       </div>
-      </motion.div>
-
       {/* Ovarian Cancer */}
       <motion.div
        className="grid lg:grid-cols-2 gap-12 items-center"

@@ -808,8 +808,8 @@ export default function LaryngealCancerPage() {
          transition={{ duration: 0.6 }}
         >
          <Image
-          src="/images/laryngeal-cancer-hero.png"
-          alt="Laryngeal cancer symptoms illustration"
+          src="/images/asbestos-exposure-information.png"
+          alt="Laryngeal cancer awareness and symptom guidance"
           width={500}
           height={600}
           className="rounded-lg shadow-lg"
