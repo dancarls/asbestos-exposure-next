@@ -267,7 +267,7 @@ export default function LungCancerPage() {
        transition={{ duration: 0.6 }}
       >
        <Image
-        src="/images/lung-cancer-hero.png"
+        src="/images/asbestos-fibers-in-lung.png"
         alt="Lung anatomy showing respiratory system"
         width={500}
         height={300}
@@ -853,7 +853,7 @@ export default function LungCancerPage() {
          transition={{ duration: 0.6 }}
         >
          <Image
-          src="/images/lung-cancer-hero.png"
+          src="/images/related-lung-cancer.png"
           alt="Lung cancer symptoms illustration"
           width={500}
           height={600}

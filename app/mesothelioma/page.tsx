@@ -268,7 +268,7 @@ export default function MesotheliomaPage() {
        transition={{ duration: 0.6 }}
       >
        <Image
-        src="/images/mesothelioma-hero.png"
+        src="/images/mesothelioma-alt.png"
         alt="Mesothelium anatomy showing protective lining"
         width={500}
         height={300}
@@ -783,7 +783,7 @@ export default function MesotheliomaPage() {
          transition={{ duration: 0.6 }}
         >
          <Image
-          src="/images/mesothelioma-hero.png"
+          src="/images/mesothelioma-lab.png"
           alt="Mesothelioma symptoms illustration"
           width={500}
           height={600}

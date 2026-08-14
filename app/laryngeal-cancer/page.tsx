@@ -808,7 +808,7 @@ export default function LaryngealCancerPage() {
          transition={{ duration: 0.6 }}
         >
          <Image
-          src="/images/asbestos-exposure-information.png"
+          src="/images/asbestos-fibers-in-lung.png"
           alt="Laryngeal cancer awareness and symptom guidance"
           width={500}
           height={600}

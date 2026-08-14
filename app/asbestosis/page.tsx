@@ -359,7 +359,7 @@ export default function AsbestosisPage() {
        transition={{ duration: 0.6 }}
       >
        <Image
-        src="/images/asbestosis-hero.png"
+        src="/images/related-asbestosis.png"
         alt="Asbestos fibers causing lung scarring"
         width={600}
         height={400}
@@ -968,7 +968,7 @@ export default function AsbestosisPage() {
        transition={{ duration: 0.6 }}
       >
        <Image
-        src="/images/health-risks-medical-consultation.png"
+        src="/images/asbestosis-progression.png"
         alt="Asbestosis treatment facility"
         width={600}
         height={400}
@@ -1358,7 +1358,7 @@ export default function AsbestosisPage() {
        transition={{ duration: 0.6 }}
       >
        <Image
-        src="/images/health-risks-medical-consultation.png"
+        src="/images/asbestosis-treatment.png"
         alt="Hope and medical research"
         width={600}
         height={400}
