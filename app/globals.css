@@ -55,3 +55,123 @@ body {
   background-color: hsl(var(--background));
   color: hsl(var(--foreground));
 }
+
+/* =============================================================
+ * Site-specific overrides
+ * =============================================================
+ * Loaded after the base + Tailwind Typography plugin, so anything
+ * here overrides both.
+ */
+
+/* Prose blocks (long-form content pages) --------------------- */
+/* Make paragraphs breathe, headings visually distinct, and
+ * lists comfortable to scan. Applies wherever <div class="prose">
+ * is used. */
+.prose {
+  max-width: 65ch;
+}
+.prose p,
+.prose li {
+  line-height: 1.75;
+  color: rgb(30 41 59); /* slate-800 */
+}
+.prose p {
+  margin-top: 1.1em;
+  margin-bottom: 1.1em;
+}
+.prose h2 {
+  color: rgb(15 23 42); /* slate-900 */
+  font-size: 1.75rem;
+  line-height: 1.25;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  border-bottom: 1px solid rgb(226 232 240); /* slate-200 */
+  padding-bottom: 0.4rem;
+}
+.prose h3 {
+  color: rgb(15 23 42);
+  font-size: 1.35rem;
+  line-height: 1.3;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+.prose ul,
+.prose ol {
+  margin-top: 1rem;
+  margin-bottom: 1.25rem;
+  padding-left: 1.5rem;
+}
+.prose li {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+.prose li::marker {
+  color: rgb(30 64 175); /* blue-800 */
+}
+.prose a {
+  color: rgb(29 78 216); /* blue-700 */
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.prose a:hover {
+  color: rgb(30 58 138); /* blue-900 */
+}
+.prose strong {
+  color: rgb(15 23 42);
+  font-weight: 600;
+}
+.prose em {
+  color: rgb(30 41 59);
+  font-style: italic;
+}
+.prose blockquote {
+  border-left: 4px solid rgb(59 130 246); /* blue-500 */
+  padding-left: 1rem;
+  margin-left: 0;
+  color: rgb(51 65 85);
+  font-style: normal;
+}
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.925rem;
+}
+.prose thead {
+  background: rgb(241 245 249); /* slate-100 */
+}
+.prose th,
+.prose td {
+  padding: 0.6rem 0.85rem;
+  border: 1px solid rgb(226 232 240);
+  text-align: left;
+}
+
+/* Hero fallback gradient ------------------------------------- */
+/* When a PageHero has no backgroundImage, use a rich gradient
+ * with a subtle noise/pattern feel via layered gradients. */
+.hero-fallback {
+  background:
+    radial-gradient(1200px 400px at 20% 0%, rgba(59, 130, 246, 0.15) 0%, transparent 60%),
+    radial-gradient(900px 500px at 80% 20%, rgba(147, 197, 253, 0.12) 0%, transparent 55%),
+    linear-gradient(135deg, rgb(15 23 42) 0%, rgb(30 58 138) 100%);
+}
+
+/* Card lift -------------------------------------------------- */
+/* Cards inside grid contexts get a slight interactive lift. */
+@media (hover: hover) {
+  .card-lift:hover {
+    transform: translateY(-2px);
+  }
+}
+
+/* Table wrapping for narrow screens -------------------------- */
+.table-wrap {
+  overflow-x: auto;
+}
+.table-wrap table {
+  min-width: 640px;
+}
