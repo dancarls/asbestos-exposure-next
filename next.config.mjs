@@ -1,11 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  // App Router is the default in Next.js 14+; the old experimental flag is removed.
-  eslint: {
-    // Keep this on so builds don't break on stylistic lint errors while the
-    // codebase catches up. Lint is still run in dev and CI.
-    ignoreDuringBuilds: true,
-  },
+  // App Router is the default. Next.js 16 removed the `eslint` config key;
+  // `next build` no longer runs lint.
   typescript: {
     // Same rationale — we run tsc separately, not as a deploy gate.
     ignoreBuildErrors: true,
