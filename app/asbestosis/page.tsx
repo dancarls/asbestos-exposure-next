@@ -954,7 +954,7 @@ export default function AsbestosisPage() {
         <div>
          <div className="flex justify-between mb-2">
           <span className="text-sm font-medium">Treatment Market Growth</span>
-          <span className="text-sm text-gray-600">$1.2B > $2.4B by 2032</span>
+          <span className="text-sm text-gray-600">{"$1.2B > $2.4B by 2032"}</span>
          </div>
          <Progress value={75} className="h-3" />
          <p className="text-xs text-gray-500 mt-1">8.0% CAGR growth rate</p>
